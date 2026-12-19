@@ -34,7 +34,7 @@ section { scroll-margin-top: 70px; }
   min-height: 90vh;
   background:
     linear-gradient(rgba(14, 42, 64, 0.82), rgba(27, 79, 114, 0.75)),
-    url("images/hero.jpg") center / cover no-repeat,
+    url("images/hero.webp") center / cover no-repeat,
     var(--tn-blue);
 }
 .hero-kicker {
