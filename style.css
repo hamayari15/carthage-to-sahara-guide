@@ -313,6 +313,47 @@ h1, h2, h3, h4, .navbar-brand {
   color: #fff;
 }
 
+.page-hero {
+  position: relative;
+  min-height: 45vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: #fff;
+  background: var(--tn-navy);
+}
+.page-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.page-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(14, 42, 64, 0.3), rgba(14, 42, 64, 0.85));
+}
+.page-hero .container {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 2.5rem;
+}
+.page-hero h1 { font-weight: 700; }
+.page-hero .breadcrumb {
+  --bs-breadcrumb-divider-color: rgba(255, 255, 255, 0.6);
+  --bs-breadcrumb-item-active-color: #fff;
+}
+.page-hero .breadcrumb a {
+  color: #ffd9dc;
+  text-decoration: none;
+}
+.facts-card.sticky-lg-top {
+  top: calc(var(--nav-height) + 1rem);
+  z-index: 1;
+}
+
 @media (max-width: 575.98px) {
   .cta-card { padding: 2.25rem 1.5rem; }
   .cta-actions .btn { width: 100%; }
